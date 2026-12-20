@@ -7,5 +7,5 @@ def maxsum(arr):
             if total>max_sum:
                 max_sum=total
     return max_sum
-arr = [2, -1, 3, -5, 4]
-print(maxsum(arr))
+nums = [-4, 3, -2, 5]
+print(maxsum(nums))
