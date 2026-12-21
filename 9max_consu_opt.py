@@ -8,3 +8,4 @@ def max_sum(arr,k):
 arr=[1,2,3,4,5,6,7,8]
 k=4
 print(max_sum(arr,k))
+#we have done somthing new for now can you we have the sum of it
