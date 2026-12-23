@@ -1,3 +1,4 @@
+# and  it is very difficult and have
 def productself(nums):
     n=len(nums)
     result=[1]*n
