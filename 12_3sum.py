@@ -12,5 +12,7 @@ def three_sum(arr):
 
 arr = [-1, 0, 1, 2, -1, -4]
 print(three_sum(arr))
+# it is a brute force sloved
+# time complexity is O(n3)
 
                 
