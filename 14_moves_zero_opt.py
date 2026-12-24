@@ -10,4 +10,3 @@ def moves_zero(arr):
     return arr
 arr = [0, 1, 0, 3, 12]
 print(moves_zero(arr))
-fff
